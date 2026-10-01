@@ -1,0 +1,13 @@
+2026-10-01 19:12:13,408 === Trend Rebalance [LIVE] — 2026-10-01T19:12:13.408191 ===
+2026-10-01 19:12:13,408 Fetching month-end closes from yfinance...
+2026-10-01 19:12:16,788   Signal month: 2026-09-30  (240 months of history)
+2026-10-01 19:12:16,791   In-trend sleeves (4/9): ['SPY', 'EFA', 'EEM', 'DBC']
+2026-10-01 19:12:16,792   BIL (cash) weight: 55.6%
+2026-10-01 19:12:16,792     SPY   11.11%
+2026-10-01 19:12:16,792     EFA   11.11%
+2026-10-01 19:12:16,792     EEM   11.11%
+2026-10-01 19:12:16,792     DBC   11.11%
+2026-10-01 19:12:16,792     BIL   55.56%
+2026-10-01 19:12:16,913   Connected to Alpaca paper account. Rebalancing (LIVE)...
+2026-10-01 19:12:19,441 State saved to /home/runner/work/tred_on_etfs/tred_on_etfs/data/portfolio_state.json
+2026-10-01 19:12:19,441 === Done ===
