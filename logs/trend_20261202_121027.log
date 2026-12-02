@@ -1,0 +1,11 @@
+2026-12-02 12:10:27,257 === Trend Rebalance [LIVE] — 2026-12-02T12:10:27.257054 ===
+2026-12-02 12:10:27,257 Fetching month-end closes from yfinance...
+2026-12-02 12:10:30,021   Signal month: 2026-11-30  (240 months of history)
+2026-12-02 12:10:30,024   In-trend sleeves (2/9): ['SPY', 'VNQ']
+2026-12-02 12:10:30,025   BIL (cash) weight: 77.8%
+2026-12-02 12:10:30,025     SPY   11.11%
+2026-12-02 12:10:30,025     VNQ   11.11%
+2026-12-02 12:10:30,025     BIL   77.78%
+2026-12-02 12:10:30,133   Connected to Alpaca paper account. Rebalancing (LIVE)...
+2026-12-02 12:10:31,789 State saved to /home/runner/work/tred_on_etfs/tred_on_etfs/data/portfolio_state.json
+2026-12-02 12:10:31,789 === Done ===
